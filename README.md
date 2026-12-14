@@ -68,7 +68,7 @@ Requires **Python 3.10+** (zero third-party `pip` packages needed):
 python server.py
 ```
 
-Open your browser to: **http://127.0.0.1:8000**
+Open your browser to: https://helping-hands-donation-network.onrender.com
 
 ---
 
