@@ -22,9 +22,11 @@ from typing import Any
 from urllib.parse import parse_qs, urlparse
 
 ROOT_DIR = Path(__file__).resolve().parent
-DOCS_DIR = ROOT_DIR / "docs"
-SCRIPTS_DIR = ROOT_DIR / "scripts"
-DATA_DIR = ROOT_DIR / "data"
+
+DOCS_DIR = ROOT_DIR
+SCRIPTS_DIR = ROOT_DIR
+DATA_DIR = ROOT_DIR
+
 
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
