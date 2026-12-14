@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pallavitutta222-collab.github.io/helping-hands-donation-network/sitemap.xml

@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Helping Hands Donation Network — Zero-Waste Food Rescue &amp; Biogas Platform</title>
+  <meta name="description" content="Helping Hands Donation Network by Pallavi Tutta, Ayitha Mithila Chowdary, and Hrishika Birru (Woxsen University SIP): bridging surplus food donors with NGOs, orphanages, and old-age homes while converting spoiled food into renewable biogas energy." />
+  <meta name="keywords" content="Helping Hands Donation Network, food donation network, zero waste food rescue, biogas from food waste, Woxsen University SIP, Pallavi Tutta, SDG 2 Zero Hunger, surplus food redistribution" />
+  <meta name="author" content="Pallavi Tutta, Ayitha Mithila Chowdary, Hrishika Birru" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://pallavitutta222-collab.github.io/helping-hands-donation-network/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Helping Hands Donation Network — Zero-Waste Food Rescue &amp; Biogas Platform" />
+  <meta property="og:description" content="Bridge surplus food from restaurants and dhabas to NGOs, orphanages, and old-age homes, and convert spoiled food into renewable biogas." />
+  <meta property="og:url" content="https://pallavitutta222-collab.github.io/helping-hands-donation-network/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Helping Hands Donation Network",
+    "url": "https://pallavitutta222-collab.github.io/helping-hands-donation-network/",
+    "applicationCategory": "SocialNetworkingApplication",
+    "description": "Zero-waste surplus food redistribution and biogas renewable energy platform developed at Woxsen University.",
+    "author": [
+      { "@type": "Person", "name": "Pallavi Tutta" },
+      { "@type": "Person", "name": "Ayitha Mithila Chowdary" },
+      { "@type": "Person", "name": "Hrishika Birru" }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <span class="brand-mark" aria-hidden="true">HH</span>
+        <span class="brand-text">
+          <strong>Helping Hands</strong>
+          <small>Zero-Waste Food &amp; Biogas Network</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <button class="nav-link active" data-tab="home">Home</button>
+        <button class="nav-link" data-tab="upload">Food Upload</button>
+        <button class="nav-link" data-tab="request">Food Request</button>
+        <button class="nav-link" data-tab="delivery">Delivery Network</button>
+        <button class="nav-link" data-tab="ngo">NGO Monitoring</button>
+        <button class="nav-link" data-tab="biogas">Biogas &amp; Zero Waste</button>
+        <button class="nav-link" data-tab="about">About &amp; Stories</button>
+        <button class="nav-link" data-tab="support">Contact &amp; Admin</button>
+      </nav>
+
+      <div class="mode-pill" id="modeBadge" title="Connection mode">
+        <span class="dot"></span>
+        <span id="modeText">Connecting...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="toastBanner" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <!-- ==================== HOME TAB ==================== -->
+    <section id="tab-home" class="tab-panel active">
+      <div class="hero card-surface">
+        <div class="hero-copy">
+          <span class="eyebrow">Woxsen University • Societal Internship Project (2025–2029)</span>
+          <h1>Every Surplus Meal Rescued. Zero Food Wasted.</h1>
+          <p class="lead">
+            <strong>Helping Hands Donation Network</strong> bridges restaurants, hotels, dhabas, and households with
+            orphanages, old-age homes, and NGOs—while diverting spoiled organic food into community biogas plants for
+            clean methane energy and organic fertilizer.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-jump="upload">Donate Surplus Food</button>
+            <button class="btn btn-secondary" data-jump="request">Request Food (NGOs)</button>
+            <button class="btn btn-ghost" data-jump="biogas">Explore Biogas Plant</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="dual-flow-card">
+            <h3>Dual-Route Zero-Waste Architecture</h3>
+            <div class="flow-step">
+              <span class="step-badge">1</span>
+              <div>
+                <strong>Donor Uploads Surplus</strong>
+                <p>Restaurants, hotels &amp; dhabas log quantity, prep time &amp; condition.</p>
+              </div>
+            </div>
+            <div class="flow-branches">
+              <div class="branch edible">
+                <span class="branch-tag">Edible Food</span>
+                <p>NGOs &amp; orphanages request &rarr; Volunteers / Zomato-Swiggy links deliver safely.</p>
+              </div>
+              <div class="branch spoiled">
+                <span class="branch-tag">Spoiled / Non-Edible</span>
+                <p>Diverted to biogas digester &rarr; Methane gas (50–75%) + Organic manure.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="stats-grid" aria-label="Live Platform Metrics">
+        <article class="stat-card">
+          <span class="stat-label">Meals Rescued / Assigned</span>
+          <strong class="stat-value" id="statMeals">0</strong>
+          <small class="stat-note">Supporting SDG-2 Zero Hunger</small>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Active Surplus Listings</span>
+          <strong class="stat-value" id="statActive">0</strong>
+          <small class="stat-note">Ready for NGO &amp; shelter claim</small>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Spoiled Food to Biogas</span>
+          <strong class="stat-value" id="statSpoiledKg">0 kg</strong>
+          <small class="stat-note">Diverted away from landfills</small>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Renewable Biogas Yield</span>
+          <strong class="stat-value" id="statBiogasM3">0 m&sup3;</strong>
+          <small class="stat-note" id="statEnergyNote">0 kWh clean energy potential</small>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Organic Fertilizer Output</span>
+          <strong class="stat-value" id="statFertilizerKg">0 kg</strong>
+          <small class="stat-note">Nutrient-rich digested slurry</small>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Delivery Volunteers</span>
+          <strong class="stat-value" id="statVolunteers">0</strong>
+          <small class="stat-note">Active community &amp; partner riders</small>
+        </article>
+      </section>
+
+      <div class="grid-2">
+        <section class="card-surface">
+          <h2>Aligned Sustainable Development Goals (SDGs)</h2>
+          <div class="sdg-list">
+            <div class="sdg-item sdg-1">
+              <span class="sdg-num">SDG 1</span>
+              <div>
+                <h3>No Poverty</h3>
+                <p>Supports vulnerable families and low-income communities by providing nutritious surplus meals at zero cost.</p>
+              </div>
+            </div>
+            <div class="sdg-item sdg-2">
+              <span class="sdg-num">SDG 2</span>
+              <div>
+                <h3>Zero Hunger</h3>
+                <p>Redistributes edible surplus from restaurants, hotels, and banquets directly to orphanages, shelters, and old-age homes.</p>
+              </div>
+            </div>
+            <div class="sdg-item sdg-12">
+              <span class="sdg-num">SDG 12</span>
+              <div>
+                <h3>Responsible Consumption &amp; Production</h3>
+                <p>Follows the 3R Zero-Waste model (Reduce, Reuse, Recycle) so neither edible meals nor spoiled food go to landfill.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-surface">
+          <h2>Field Research Snapshot (Nearby Restaurants &amp; Dhabas)</h2>
+          <p class="muted">Sample field-research analytics modeled after local outlets including F3 Family Restaurant and Suhana Dhaba.</p>
+          <div id="fieldAnalyticsContainer" class="analytics-bars"></div>
+        </section>
+      </div>
+
+      <section class="card-surface">
+        <h2>10-Step End-to-End Platform Workflow</h2>
+        <ol class="workflow-grid">
+          <li><span>01</span> Restaurants upload surplus food details</li>
+          <li><span>02</span> Records stored in centralized database</li>
+          <li><span>03</span> NGOs &amp; orphanages view live availability</li>
+          <li><span>04</span> Receivers submit food requests</li>
+          <li><span>05</span> Volunteers receive pickup alerts</li>
+          <li><span>06</span> Food collected &amp; delivered safely</li>
+          <li><span>07</span> NGOs monitor &amp; verify distribution</li>
+          <li><span>08</span> Spoiled food routed to biogas plants</li>
+          <li><span>09</span> Anaerobic digestion yields methane energy</li>
+          <li><span>10</span> Impact &amp; transparency reports updated</li>
+        </ol>
+      </section>
+    </section>
+
+    <!-- ==================== FOOD UPLOAD TAB ==================== -->
+    <section id="tab-upload" class="tab-panel">
+      <div class="grid-2-asym">
+        <section class="card-surface">
+          <div class="section-head">
+            <h2>Food Donor Upload Module</h2>
+            <p class="muted">Restaurants, hotels, dhabas, supermarkets, and households can log surplus food. Edible meals go to NGOs; spoiled food routes straight to biogas units.</p>
+          </div>
+          <form id="donationForm" class="stack-form">
+            <div class="form-row">
+              <label>
+                Donor / Outlet Name *
+                <input type="text" name="donor_name" required placeholder="e.g., F3 Family Restaurant" />
+              </label>
+              <label>
+                Donor Type
+                <select name="donor_type">
+                  <option>Restaurant</option>
+                  <option>Dhaba</option>
+                  <option>Hotel</option>
+                  <option>Event Organizer</option>
+                  <option>Supermarket</option>
+                  <option>Household</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Food Item / Description *
+                <input type="text" name="food_item" required placeholder="e.g., Veg Biryani, Dal Fry &amp; Roti" />
+              </label>
+              <label>
+                Category
+                <select name="category">
+                  <option>Prepared Meals</option>
+                  <option>Event Surplus</option>
+                  <option>Bakery &amp; Bread</option>
+                  <option>Fruits &amp; Vegetables</option>
+                  <option>Organic Kitchen Waste</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Quantity (kg) *
+                <input type="number" step="0.5" min="0.5" name="quantity_kg" required placeholder="15" />
+              </label>
+              <label>
+                Estimated Servings (if edible)
+                <input type="number" min="0" name="servings" placeholder="Auto-calculated if blank" />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Preparation Time
+                <input type="text" name="prepared_at" placeholder="e.g., 14:30 Today" />
+              </label>
+              <label>
+                Best Before / Expiry Window
+                <input type="text" name="expires_at" placeholder="e.g., 21:30 Today" />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Pickup Location *
+                <input type="text" name="location" required placeholder="e.g., NH-65 Kamkole" />
+              </label>
+              <label>
+                Food Condition Classification *
+                <select name="condition_type" id="conditionSelect" required>
+                  <option value="edible">Edible Surplus (Route to NGOs / Homes)</option>
+                  <option value="spoiled">Spoiled / Non-Edible (Route to Biogas Plant)</option>
+                </select>
+              </label>
+            </div>
+
+            <div id="biogasPlantField" class="hidden">
+              <label>
+                Destination Biogas Plant
+                <input type="text" name="plant_name" value="Kamkole Community Biogas Plant" />
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit Food Record</button>
+          </form>
+        </section>
+
+        <section class="card-surface">
+          <h3>Recent Donor Uploads</h3>
+          <p class="muted">Live log showing automatic classification between edible donations and biogas diversion.</p>
+          <div id="recentUploadsList" class="card-list"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== FOOD REQUEST TAB ==================== -->
+    <section id="tab-request" class="tab-panel">
+      <div class="card-surface">
+        <div class="section-head split-head">
+          <div>
+            <h2>Food Receiver Module (NGOs, Orphanages &amp; Old-Age Homes)</h2>
+            <p class="muted">Browse verified edible surplus donations and submit pickup requests in real time.</p>
+          </div>
+          <div class="filter-bar">
+            <select id="statusFilter" aria-label="Filter donations by status">
+              <option value="all">All Edible Listings</option>
+              <option value="Available">Available Only</option>
+              <option value="Requested">Requested</option>
+              <option value="Assigned">Assigned</option>
+              <option value="In Transit">In Transit</option>
+              <option value="Delivered">Delivered</option>
+            </select>
+          </div>
+        </div>
+        <div id="edibleListingsGrid" class="listings-grid"></div>
+      </div>
+
+      <div class="grid-2-asym">
+        <section class="card-surface">
+          <h3>Submit Food Request</h3>
+          <form id="requestForm" class="stack-form">
+            <label>
+              Select Available Donation *
+              <select name="donation_id" id="requestDonationSelect" required></select>
+            </label>
+            <div class="form-row">
+              <label>
+                Organization Name *
+                <input type="text" name="organization_name" required placeholder="e.g., Hope Children's Orphanage" />
+              </label>
+              <label>
+                Organization Type
+                <select name="organization_type">
+                  <option>Orphanage</option>
+                  <option>Old-Age Home</option>
+                  <option>NGO</option>
+                  <option>Homeless Shelter</option>
+                  <option>Community Kitchen</option>
+                </select>
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                Contact Person *
+                <input type="text" name="contact_person" required placeholder="Coordinator name" />
+              </label>
+              <label>
+                Requested Servings
+                <input type="number" min="1" name="requested_servings" placeholder="Leave blank for full batch" />
+              </label>
+            </div>
+            <label>
+              Delivery Address *
+              <input type="text" name="delivery_address" required placeholder="Full drop-off address" />
+            </label>
+            <label>
+              Distribution Notes
+              <input type="text" name="notes" placeholder="e.g., Need insulated containers before 8 PM" />
+            </label>
+            <button type="submit" class="btn btn-primary">Send Food Request</button>
+          </form>
+        </section>
+
+        <section class="card-surface">
+          <h3>Active Food Requests &amp; Tracking</h3>
+          <div id="requestsList" class="card-list"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== DELIVERY NETWORK TAB ==================== -->
+    <section id="tab-delivery" class="tab-panel">
+      <div class="grid-2-asym">
+        <section class="card-surface">
+          <h2>Volunteer &amp; Delivery Network</h2>
+          <p class="muted">Assign community volunteers or integrated delivery partners (Zomato / Swiggy rescue links) to active requests and update transit status.</p>
+          <div id="deliveryQueue" class="card-list"></div>
+        </section>
+
+        <section class="card-surface">
+          <h3>Register Delivery Volunteer / Partner</h3>
+          <form id="volunteerForm" class="stack-form">
+            <label>
+              Full Name *
+              <input type="text" name="name" required placeholder="e.g., Priya Menon" />
+            </label>
+            <label>
+              Phone Number *
+              <input type="text" name="phone" required placeholder="+91-98XXXXXXXX" />
+            </label>
+            <div class="form-row">
+              <label>
+                Vehicle Type
+                <select name="vehicle_type">
+                  <option>Two-Wheeler</option>
+                  <option>Scooter</option>
+                  <option>Cargo E-Bike</option>
+                  <option>Delivery Van</option>
+                </select>
+              </label>
+              <label>
+                Network Affiliation
+                <select name="partner_network">
+                  <option>Community Volunteer</option>
+                  <option>Zomato Feeding Partner</option>
+                  <option>Swiggy Rescue Link</option>
+                  <option>Woxsen NSS Volunteer</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              Service Zone *
+              <input type="text" name="zone" required placeholder="e.g., Kamkole &amp; Sadashivpet" />
+            </label>
+            <button type="submit" class="btn btn-primary">Register Volunteer</button>
+          </form>
+
+          <hr class="divider" />
+          <h3>Registered Fleet</h3>
+          <div id="volunteersList" class="card-list compact"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== NGO MONITORING TAB ==================== -->
+    <section id="tab-ngo" class="tab-panel">
+      <section class="card-surface">
+        <div class="section-head split-head">
+          <div>
+            <h2>NGO Monitoring &amp; Transparency Audit</h2>
+            <p class="muted">Verify food quality, confirm beneficiary delivery, maintain audit logs, and download distribution reports.</p>
+          </div>
+          <div class="hero-actions">
+            <button class="btn btn-secondary" id="exportCsvBtn">Download CSV Audit Report</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Donor</th>
+                <th>Food Item</th>
+                <th>Qty (kg)</th>
+                <th>Route</th>
+                <th>Status</th>
+                <th>NGO Verification</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="ngoAuditTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== BIOGAS & ZERO WASTE TAB ==================== -->
+    <section id="tab-biogas" class="tab-panel">
+      <section class="card-surface">
+        <h2>Four-Stage Anaerobic Digestion Process</h2>
+        <p class="muted">Spoiled or non-edible food waste never enters a landfill—it powers clean cooking gas and organic agriculture.</p>
+        <div class="stages-grid">
+          <article class="stage-card">
+            <span class="stage-num">Stage 1</span>
+            <h3>Input (Slurry Formation)</h3>
+            <p>Spoiled food, vegetable peels, and kitchen waste are mixed with water (1:1 ratio) to create a microbial slurry fed via the inlet tank.</p>
+          </article>
+          <article class="stage-card">
+            <span class="stage-num">Stage 2</span>
+            <h3>Digester (Anaerobic)</h3>
+            <p>Inside an airtight, oxygen-free chamber, anaerobic bacteria decompose complex organic compounds into simpler acids and precursors.</p>
+          </article>
+          <article class="stage-card">
+            <span class="stage-num">Stage 3</span>
+            <h3>Gas Formation</h3>
+            <p>Methanogenic bacteria produce biogas containing <strong>50–75% Methane (CH&#8324;)</strong>, <strong>25–45% CO&#8322;</strong>, and trace gases stored in the gas holder.</p>
+          </article>
+          <article class="stage-card">
+            <span class="stage-num">Stage 4</span>
+            <h3>Pressure &amp; Slurry Outlet</h3>
+            <p>Gas pressure pushes nutrient-rich digested slurry into the outlet tank for use as <strong>organic fertilizer</strong>, while pipeline gas supplies clean fuel.</p>
+          </article>
+        </div>
+      </section>
+
+      <div class="grid-2-asym">
+        <section class="card-surface">
+          <h3>Interactive Biogas Yield &amp; Impact Simulator</h3>
+          <form id="biogasSimForm" class="stack-form">
+            <label>
+              Spoiled Food Waste Mass (kg): <strong id="simWasteLabel">50 kg</strong>
+              <input type="range" id="simWasteRange" min="5" max="500" step="5" value="50" />
+            </label>
+            <label>
+              Target Methane Share (% CH&#8324;, report range 50–75%): <strong id="simMethaneLabel">62%</strong>
+              <input type="range" id="simMethaneRange" min="50" max="75" step="1" value="62" />
+            </label>
+          </form>
+          <div class="sim-results" id="simResultsGrid"></div>
+        </section>
+
+        <section class="card-surface">
+          <h3>Biogas Plant Diversion Log</h3>
+          <p class="muted">Every spoiled upload automatically creates a plant processing batch below.</p>
+          <div id="biogasBatchesList" class="card-list"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & STORIES TAB ==================== -->
+    <section id="tab-about" class="tab-panel">
+      <div class="grid-2">
+        <section class="card-surface">
+          <h2>About the Project &amp; Team</h2>
+          <p>
+            Developed as a <strong>Societal Internship Project (SIP)</strong> at the <strong>School of Technology, Woxsen University</strong>
+            (Academic Year 2025–2029), the Helping Hands Donation Network unites web technology, social service, and renewable energy engineering.
+          </p>
+          <h3>Project Team</h3>
+          <ul class="clean-list">
+            <li>
+              <strong>Pallavi Tutta</strong> &mdash; <code>25WU0101163</code><br />
+              <small class="muted">
+                <a href="mailto:pallavitutta222@gmail.com">pallavitutta222@gmail.com</a> &bull;
+                <a href="https://github.com/pallavitutta222-collab" target="_blank" rel="noopener noreferrer">GitHub</a> &bull;
+                <a href="https://www.linkedin.com/in/pallavi-tutta-924492384" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              </small>
+            </li>
+            <li><strong>Ayitha Mithila Chowdary</strong> &mdash; <code>25WU0102327</code></li>
+            <li><strong>Hrishika Birru</strong> &mdash; <code>25WU0101047</code> (Architecture Blueprint Design)</li>
+          </ul>
+          <h3>Academic Mentorship</h3>
+          <ul class="clean-list">
+            <li><strong>Mentor:</strong> Prof. Meher Gayatri Devi Tiwari</li>
+            <li><strong>SIP Coordinator:</strong> Dr. Dharavat Nagaraju</li>
+            <li><strong>1st Year Program Director:</strong> Dr. Venkat Narayana Pappula</li>
+          </ul>
+        </section>
+
+        <section class="card-surface">
+          <h2>Core Objectives &amp; Future Roadmap</h2>
+          <ul class="clean-list">
+            <li>Connect restaurants, hotels, NGOs, volunteers, orphanages, and old-age homes on one transparent network.</li>
+            <li>Eliminate communication gaps and pickup delays to prevent edible food spoilage.</li>
+            <li>Divert non-edible waste to biogas plants to cut landfill methane emissions and generate clean fuel.</li>
+            <li>Conduct field studies at nearby restaurants &amp; dhabas including <strong>F3</strong> and <strong>Suhana</strong>.</li>
+          </ul>
+          <h3>Future Enhancements</h3>
+          <div class="pill-cloud">
+            <span class="pill">Mobile App (Android / iOS)</span>
+            <span class="pill">Live GPS Delivery Tracking</span>
+            <span class="pill">AI Food Demand Prediction</span>
+            <span class="pill">Automated Pickup Alerts</span>
+            <span class="pill">Partner Biogas Plant API</span>
+          </div>
+        </section>
+      </div>
+
+      <section class="card-surface">
+        <h2>Impact &amp; Success Stories</h2>
+        <div class="stories-grid">
+          <article class="story-card">
+            <span class="story-tag">Restaurant &rarr; Orphanage</span>
+            <h3>Evening Banquet Surplus Rescued</h3>
+            <p>26 kg of freshly prepared veg biryani and sweet pongal trays were verified by NGO monitors and delivered to 60 children before 8:30 PM.</p>
+          </article>
+          <article class="story-card">
+            <span class="story-tag">Dhaba &rarr; Old-Age Home</span>
+            <h3>Daily Highway Dhaba Coordination</h3>
+            <p>Suhana Dhaba paired with a Zomato/volunteer relay to supply warm rotis and dal to 32 senior residents at Shanti Niketan Old-Age Home.</p>
+          </article>
+          <article class="story-card">
+            <span class="story-tag">Spoiled Food &rarr; Clean Fuel</span>
+            <h3>Zero-Waste Biogas Recovery</h3>
+            <p>49.5 kg of spoiled kitchen prep across partner kitchens generated nearly 6 m&sup3; of biogas (~36 kWh energy equivalent) plus 13.8 kg organic manure.</p>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== SUPPORT & ADMIN TAB ==================== -->
+    <section id="tab-support" class="tab-panel">
+      <div class="grid-2-asym">
+        <section class="card-surface">
+          <h2>Contact &amp; Support Center</h2>
+          <p class="muted">Restaurants, NGOs, volunteers, and community members can submit inquiries, partnership requests, or delivery complaints, or email <a href="mailto:pallavitutta222@gmail.com">pallavitutta222@gmail.com</a>.</p>
+          <form id="supportForm" class="stack-form">
+            <div class="form-row">
+              <label>
+                Your Name *
+                <input type="text" name="name" required placeholder="Full name" />
+              </label>
+              <label>
+                Email Address *
+                <input type="email" name="email" required placeholder="you@example.org" />
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                Role
+                <select name="role">
+                  <option>Restaurant / Food Donor</option>
+                  <option>NGO / Orphanage / Old-Age Home</option>
+                  <option>Delivery Volunteer</option>
+                  <option>Biogas Plant Partner</option>
+                  <option>Community Member</option>
+                </select>
+              </label>
+              <label>
+                Subject *
+                <input type="text" name="subject" required placeholder="e.g., Partner Onboarding" />
+              </label>
+            </div>
+            <label>
+              Message *
+              <textarea name="message" rows="4" required placeholder="Describe how we can help..."></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Submit Support Ticket</button>
+          </form>
+        </section>
+
+        <section class="card-surface">
+          <div class="section-head split-head">
+            <div>
+              <h3>Admin &amp; Support Queue</h3>
+              <p class="muted">Track open tickets or reset demo state.</p>
+            </div>
+            <button class="btn btn-danger-outline" id="resetDemoBtn">Reset Demo Data</button>
+          </div>
+          <div id="supportTicketsList" class="card-list"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Helping Hands Donation Network</strong> &mdash; School of Technology, Woxsen University (SIP 2025&ndash;2029)
+      </div>
+      <div class="muted">
+        Team: Pallavi Tutta &bull; Ayitha Mithila Chowdary &bull; Hrishika Birru | Mentor: Prof. Meher Gayatri Devi Tiwari
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

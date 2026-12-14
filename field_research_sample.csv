@@ -1,0 +1,11 @@
+date,outlet_name,outlet_type,food_category,prepared_kg,surplus_kg,edible_kg,spoiled_kg,destination
+2026-11-25,F3 Family Restaurant,Restaurant,Cooked Rice & Curry,145.0,22.5,18.0,4.5,Orphanage + Biogas Plant
+2026-11-25,Suhana Dhaba,Dhaba,Roti & Dal Tadka,110.0,19.0,15.5,3.5,Old-Age Home + Biogas Plant
+2026-11-26,F3 Family Restaurant,Restaurant,Biryani & Salan,160.0,26.0,21.0,5.0,NGO Shelter + Biogas Plant
+2026-11-26,Suhana Dhaba,Dhaba,Mixed Veg & Rice,95.0,14.5,11.0,3.5,Community Kitchen + Biogas Plant
+2026-11-27,Kamkole Highway Hotel,Hotel,Breakfast Idli & Sambar,80.0,12.0,9.5,2.5,Orphanage + Biogas Plant
+2026-11-27,Campus Banquet Hall,Event,Buffet Meals & Sweets,210.0,34.0,28.0,6.0,NGO Network + Biogas Plant
+2026-11-28,F3 Family Restaurant,Restaurant,Veg Pulao & Paneer,150.0,20.0,16.5,3.5,Old-Age Home + Biogas Plant
+2026-11-28,Suhana Dhaba,Dhaba,Paratha & Sabzi,105.0,16.0,13.0,3.0,Homeless Shelter + Biogas Plant
+2026-11-29,Green Valley Mess,Hostel Mess,Chapati & Sambar,190.0,25.0,19.0,6.0,NGO Shelter + Biogas Plant
+2026-11-29,Kamkole Highway Hotel,Hotel,South Indian Thali,90.0,13.0,10.5,2.5,Orphanage + Biogas Plant

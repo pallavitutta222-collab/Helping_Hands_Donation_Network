@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: helping-hands-donation-network
+    runtime: python
+    buildCommand: ""
+    startCommand: python server.py
+    plan: free
